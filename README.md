@@ -98,7 +98,7 @@
 
 
 <div align="center">
-<img src="./assets/workspace.png" alt="Pixel art of a developer workspace at night" width="100%" />
+<img src="./assets/workspace.svg" alt="Animated developer workspace terminal" width="100%" />
 </div>
 
 ## 🔗 Connect with Me
