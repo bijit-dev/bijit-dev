@@ -56,7 +56,9 @@
 
 > ## Frontend
 >
-> <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwindcss,reactrouter,vite,gsap,threejs&amp;theme=dark" alt="React, Next.js, HTML5, CSS3, Tailwind CSS, React Router, and Vite icons" height="48" />
+> <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwindcss,vite,threejs&amp;theme=dark" alt="React, Next.js, HTML5, CSS3, Tailwind CSS, React Router, and Vite icons" height="48" />
+> <img src="https://img.shields.io/badge/React_Router-161B22?style=for-the-badge&amp;logo=reactrouter&amp;logoColor=F0883E" alt="React Router" />
+> <img src="https://img.shields.io/badge/GSAP-161B22?style=for-the-badge&amp;logo=greensock&amp;logoColor=3FB950" alt="GSAP" />
 >
 > React.js · Next.js · HTML5 · CSS3 · Tailwind CSS · React Router · Vite · GSAP · React Three Fiber
 
