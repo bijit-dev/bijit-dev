@@ -37,9 +37,9 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-<img src="https://www.gitskins.com/api/section/stack?username=bijit-dev&amp;theme=github-dark" alt="Bijit Deb language stack" width="100%" />
+<img src="https://www.gitskins.com/api/section/stack?username=bijit-dev&amp;theme=forest" alt="Bijit Deb language stack" width="100%" />
 <br/>
-<img src="https://www.gitskins.com/api/section/stats?username=bijit-dev&amp;theme=github-dark" alt="Bijit Deb profile signal: stars, contributions, repositories, and followers" width="100%" />
+<img src="https://www.gitskins.com/api/section/stats?username=bijit-dev&amp;theme=forest" alt="Bijit Deb profile signal: stars, contributions, repositories, and followers" width="100%" />
 <br/>
 <img src="https://ghchart.rshah.org/3fb950/bijit-dev" alt="Bijit Deb contribution activity chart" width="100%" />
 <br/>
@@ -95,6 +95,26 @@
 > <img src="https://skillicons.dev/icons?i=git,github,gitlab,postman,vscode&amp;theme=dark" alt="Git, GitHub, GitLab, Postman, and VS Code icons" height="48" />
 >
 > Git · GitHub · GitLab · Postman · VS Code
+
+
+### Layer & Technology
+
+| Layer | Technology |
+| --- | --- |
+| Frontend | Next.js, TypeScript |
+| UI | Tailwind CSS |
+| Animation | GSAP, React Three Fiber |
+| Backend | Next.js API Routes |
+| Database | PostgreSQL |
+| ORM | Prisma |
+| Validation | Zod |
+| Authentication | Auth.js + RBAC |
+| Caching | Redis |
+| Background Jobs | BullMQ |
+| Storage | Cloudflare R2 |
+| Reverse Proxy | Nginx |
+| Deployment | Docker, Hostinger VPS |
+| Monitoring | Grafana, Prometheus |
 
 <div align="center">
 <img src="./assets/workspace.png" alt="Pixel art of a developer workspace at night" width="100%" />
