@@ -9,10 +9,9 @@
 ## 📌 About Me
 
 - 💻 **Full-Stack Developer | Shopify App Developer** with **2+ years** of experience, based in **Dhaka, Bangladesh**
-- 🛍️ I build **Shopify embedded applications** with Remix, Polaris, App Bridge, and the Shopify Admin & GraphQL APIs
-- 🚀 I develop production web applications with **React, Next.js, TypeScript, Node.js, and Express**, backed by **PostgreSQL, Prisma, MongoDB, and Redis**
-- 🔐 I work on authentication, REST & GraphQL integrations, merchant dashboards, and deployment with **Docker**, Nginx, and Linux
-- 🌐 Portfolio: **[bijitdeb.vercel.app](https://bijitdeb.vercel.app/)** · 📫 **bijitdeb8@gmail.com** · Open to professional opportunities as a Full-Stack Software Developer
+- 🎯 Focused on scalable web applications and eCommerce experiences that are fast, reliable, and maintainable
+- 🌐 Portfolio: **[bijitdeb.vercel.app](https://bijitdeb.vercel.app/)** · 📫 **bijitdeb8@gmail.com**
+- 💼 Open to collaboration, networking, and professional opportunities as a Full-Stack Software Developer
 
 ## 💼 Professional Experience
 
@@ -53,55 +52,55 @@
 
 > ## Programming Languages
 >
-> <img src="https://skillicons.dev/icons?i=js,ts,py,java,cpp&amp;theme=dark" alt="JavaScript, TypeScript, Python, Java, and C++ icons" height="40" />
+> <img src="https://skillicons.dev/icons?i=js,ts,py,java,cpp&amp;theme=dark" alt="JavaScript, TypeScript, Python, Java, and C++ icons" height="32" align="middle" />
 >
 > JavaScript · TypeScript · Python · Java · C++
 
 > ## Frontend
 >
-> <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwindcss,vite,threejs&amp;theme=dark" alt="React, Next.js, HTML5, CSS3, Tailwind CSS, React Router, and Vite icons" height="40" />
-> <img src="https://img.shields.io/badge/React_Router-161B22?style=for-the-badge&amp;logo=reactrouter&amp;logoColor=F0883E" alt="React Router" height="40" />
-> <img src="https://img.shields.io/badge/GSAP-161B22?style=for-the-badge&amp;logo=greensock&amp;logoColor=3FB950" alt="GSAP" height="40" />
+> <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwindcss,vite,threejs&amp;theme=dark" alt="React, Next.js, HTML5, CSS3, Tailwind CSS, React Router, and Vite icons" height="32" align="middle" />
+> <img src="https://img.shields.io/badge/React_Router-161B22?style=for-the-badge&amp;logo=reactrouter&amp;logoColor=F0883E" alt="React Router" height="32" align="middle" />
+> <img src="https://img.shields.io/badge/GSAP-161B22?style=for-the-badge&amp;logo=greensock&amp;logoColor=3FB950" alt="GSAP" height="32" align="middle" />
 >
 > React.js · Next.js · HTML5 · CSS3 · Tailwind CSS · React Router · Vite · GSAP · React Three Fiber
 
 > ## Backend
 >
-> <img src="https://skillicons.dev/icons?i=nodejs,expressjs,nextjs,graphql&amp;theme=dark" alt="Node.js, Express.js, and GraphQL icons" height="40" />
-> <img src="https://img.shields.io/badge/REST_API-161B22?style=for-the-badge&amp;logoColor=3FB950" alt="REST API" height="40" />
-> <img src="https://img.shields.io/badge/Zod-161B22?style=for-the-badge&amp;logo=zod&amp;logoColor=3FB950" alt="Zod" height="40" />
-> <img src="https://img.shields.io/badge/Auth.js_%2B_RBAC-161B22?style=for-the-badge&amp;logoColor=F0883E" alt="Auth.js and RBAC" height="40" />
-> <img src="https://img.shields.io/badge/BullMQ-161B22?style=for-the-badge&amp;logoColor=F0883E" alt="BullMQ" height="40" />
+> <img src="https://skillicons.dev/icons?i=nodejs,expressjs,nextjs,graphql&amp;theme=dark" alt="Node.js, Express.js, and GraphQL icons" height="32" align="middle" />
+> <img src="https://img.shields.io/badge/REST_API-161B22?style=for-the-badge&amp;logoColor=3FB950" alt="REST API" height="32" align="middle" />
+> <img src="https://img.shields.io/badge/Zod-161B22?style=for-the-badge&amp;logo=zod&amp;logoColor=3FB950" alt="Zod" height="32" align="middle" />
+> <img src="https://img.shields.io/badge/Auth.js_%2B_RBAC-161B22?style=for-the-badge&amp;logoColor=F0883E" alt="Auth.js and RBAC" height="32" align="middle" />
+> <img src="https://img.shields.io/badge/BullMQ-161B22?style=for-the-badge&amp;logoColor=F0883E" alt="BullMQ" height="32" align="middle" />
 >
 > Node.js · Express.js · Next.js API Routes · REST API · GraphQL · Zod · Auth.js + RBAC · BullMQ
 
 > ## Database
 >
-> <img src="https://skillicons.dev/icons?i=postgresql,mongodb,prisma,firebase,redis&amp;theme=dark" alt="PostgreSQL, MongoDB, Prisma, Firebase, and Redis icons" height="40" />
+> <img src="https://skillicons.dev/icons?i=postgresql,mongodb,prisma,firebase,redis&amp;theme=dark" alt="PostgreSQL, MongoDB, Prisma, Firebase, and Redis icons" height="32" align="middle" />
 >
 > PostgreSQL · MongoDB · Prisma · Firebase · Redis
 
 > ## Shopify Development
 >
-> <img src="https://img.shields.io/badge/Shopify-161B22?style=for-the-badge&amp;logo=shopify&amp;logoColor=3FB950" alt="Shopify" height="40" />
-> <img src="https://img.shields.io/badge/Liquid-161B22?style=for-the-badge&amp;logoColor=3FB950" alt="Liquid" height="40" />
-> <img src="https://img.shields.io/badge/Admin_API-161B22?style=for-the-badge&amp;logoColor=3FB950" alt="Shopify Admin API" height="40" />
-> <img src="https://img.shields.io/badge/GraphQL_API-161B22?style=for-the-badge&amp;logo=graphql&amp;logoColor=3FB950" alt="Shopify GraphQL API" height="40" />
-> <img src="https://img.shields.io/badge/Polaris-161B22?style=for-the-badge&amp;logoColor=3FB950" alt="Shopify Polaris" height="40" />
-> <img src="https://img.shields.io/badge/App_Bridge-161B22?style=for-the-badge&amp;logoColor=3FB950" alt="Shopify App Bridge" height="40" />
-> <img src="https://skillicons.dev/icons?i=remix&amp;theme=dark" alt="Remix icon" height="40" />
+> <img src="https://img.shields.io/badge/Shopify-161B22?style=for-the-badge&amp;logo=shopify&amp;logoColor=3FB950" alt="Shopify" height="32" align="middle" />
+> <img src="https://img.shields.io/badge/Liquid-161B22?style=for-the-badge&amp;logoColor=3FB950" alt="Liquid" height="32" align="middle" />
+> <img src="https://img.shields.io/badge/Admin_API-161B22?style=for-the-badge&amp;logoColor=3FB950" alt="Shopify Admin API" height="32" align="middle" />
+> <img src="https://img.shields.io/badge/GraphQL_API-161B22?style=for-the-badge&amp;logo=graphql&amp;logoColor=3FB950" alt="Shopify GraphQL API" height="32" align="middle" />
+> <img src="https://img.shields.io/badge/Polaris-161B22?style=for-the-badge&amp;logoColor=3FB950" alt="Shopify Polaris" height="32" align="middle" />
+> <img src="https://img.shields.io/badge/App_Bridge-161B22?style=for-the-badge&amp;logoColor=3FB950" alt="Shopify App Bridge" height="32" align="middle" />
+> <img src="https://skillicons.dev/icons?i=remix&amp;theme=dark" alt="Remix icon" height="32" align="middle" />
 >
 > Shopify · Liquid · Shopify Admin API · Shopify GraphQL API · Polaris · App Bridge · Remix
 
 > ## DevOps & Cloud
 >
-> <img src="https://skillicons.dev/icons?i=docker,nginx,linux,vercel,cloudflare,grafana,prometheus&amp;theme=dark" alt="Docker, Nginx, Linux, and Vercel icons" height="40" />
+> <img src="https://skillicons.dev/icons?i=docker,nginx,linux,vercel,cloudflare,grafana,prometheus&amp;theme=dark" alt="Docker, Nginx, Linux, and Vercel icons" height="32" align="middle" />
 >
 > Docker · Nginx · Linux · Vercel · Cloudflare R2 · Hostinger VPS · Grafana · Prometheus
 
 > ## Tools
 >
-> <img src="https://skillicons.dev/icons?i=git,github,gitlab,postman,vscode&amp;theme=dark" alt="Git, GitHub, GitLab, Postman, and VS Code icons" height="40" />
+> <img src="https://skillicons.dev/icons?i=git,github,gitlab,postman,vscode&amp;theme=dark" alt="Git, GitHub, GitLab, Postman, and VS Code icons" height="32" align="middle" />
 >
 > Git · GitHub · GitLab · Postman · VS Code
 
@@ -114,11 +113,11 @@
 
 <div align="center">
 
-<a href="https://bijitdeb.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&amp;logo=vercel&amp;logoColor=F0883E" alt="Bijit Deb portfolio" height="40" /></a>
-<a href="https://www.linkedin.com/in/bijit-deb/"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&amp;logo=linkedin&amp;logoColor=3FB950" alt="Bijit Deb on LinkedIn" height="40" /></a>
-<a href="mailto:bijitdeb8@gmail.com"><img src="https://img.shields.io/badge/Gmail-161B22?style=for-the-badge&amp;logo=gmail&amp;logoColor=3FB950" alt="Email Bijit Deb" height="40" /></a>
-<a href="https://x.com/bijitdeb01"><img src="https://img.shields.io/badge/X-161B22?style=for-the-badge&amp;logo=x&amp;logoColor=F0F6FC" alt="Bijit Deb on X" height="40" /></a>
-<a href="https://github.com/bijit-dev"><img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&amp;logo=github&amp;logoColor=F0F6FC" alt="Bijit Deb on GitHub" height="40" /></a>
+<a href="https://bijitdeb.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&amp;logo=vercel&amp;logoColor=F0883E" alt="Bijit Deb portfolio" height="32" align="middle" /></a>
+<a href="https://www.linkedin.com/in/bijit-deb/"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&amp;logo=linkedin&amp;logoColor=3FB950" alt="Bijit Deb on LinkedIn" height="32" align="middle" /></a>
+<a href="mailto:bijitdeb8@gmail.com"><img src="https://img.shields.io/badge/Gmail-161B22?style=for-the-badge&amp;logo=gmail&amp;logoColor=3FB950" alt="Email Bijit Deb" height="32" align="middle" /></a>
+<a href="https://x.com/bijitdeb01"><img src="https://img.shields.io/badge/X-161B22?style=for-the-badge&amp;logo=x&amp;logoColor=F0F6FC" alt="Bijit Deb on X" height="32" align="middle" /></a>
+<a href="https://github.com/bijit-dev"><img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&amp;logo=github&amp;logoColor=F0F6FC" alt="Bijit Deb on GitHub" height="32" align="middle" /></a>
 
 <br /><br />
 
