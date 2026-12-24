@@ -8,9 +8,9 @@
       <stop offset="1" stop-color="#0D1117"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#238636"/>
-      <stop offset="0.75" stop-color="#3FB950"/>
-      <stop offset="1" stop-color="#F0883E"/>
+      <stop offset="0" stop-color="#9E3A12"/>
+      <stop offset="0.75" stop-color="#F0883E"/>
+      <stop offset="1" stop-color="#3FB950"/>
     </linearGradient>
     <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
       <path d="M44 0H0V44" fill="none" stroke="#1C2128" stroke-width="1"/>
@@ -21,29 +21,29 @@
   <polygon points="760,0 1200,0 980,360 560,360" fill="#161B22" opacity="0.55"/>
   <circle cx="1050" cy="60" r="150" fill="none" stroke="#21262D" stroke-width="1.5"/>
   <circle cx="120" cy="300" r="110" fill="none" stroke="#21262D" stroke-width="1.5"/>
-  <g fill="#3FB950">
+  <g fill="#F0883E">
     <circle cx="180" cy="70" r="2.5" opacity="0.7"><animate attributeName="opacity" values="0.7;0.15;0.7" dur="3.2s" repeatCount="indefinite"/></circle>
     <circle cx="1020" cy="250" r="2.5" opacity="0.6"><animate attributeName="opacity" values="0.15;0.7;0.15" dur="3.8s" repeatCount="indefinite"/></circle>
     <circle cx="920" cy="90" r="2" opacity="0.5"><animate attributeName="opacity" values="0.5;0.1;0.5" dur="2.7s" repeatCount="indefinite"/></circle>
     <circle cx="260" cy="260" r="2" opacity="0.5"><animate attributeName="opacity" values="0.1;0.55;0.1" dur="4.1s" repeatCount="indefinite"/></circle>
   </g>
-  <circle cx="1050" cy="150" r="2.5" fill="#F0883E" opacity="0.8"><animate attributeName="opacity" values="0.8;0.2;0.8" dur="3.4s" repeatCount="indefinite"/></circle>
-  <rect x="-260" y="0" width="180" height="360" fill="#3FB950" opacity="0.06" transform="skewX(-18)">
+  <circle cx="1050" cy="150" r="2.5" fill="#3FB950" opacity="0.8"><animate attributeName="opacity" values="0.8;0.2;0.8" dur="3.4s" repeatCount="indefinite"/></circle>
+  <rect x="-260" y="0" width="180" height="360" fill="#F0883E" opacity="0.06" transform="skewX(-18)">
     <animate attributeName="x" values="-260;1320" dur="5.5s" repeatCount="indefinite"/>
   </rect>
   <g font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
-    <circle cx="600" cy="62" r="40" fill="none" stroke="#F0883E" stroke-width="1.6" opacity="0.55">
+    <circle cx="600" cy="62" r="40" fill="none" stroke="#3FB950" stroke-width="1.6" opacity="0.55">
       <animate attributeName="r" values="36;46;36" dur="2.8s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.6;0.12;0.6" dur="2.8s" repeatCount="indefinite"/>
     </circle>
     <rect x="566" y="28" width="68" height="68" rx="16" fill="#161B22" stroke="url(#accent)" stroke-width="2.4"/>
     <text x="600" y="74" font-size="30" font-weight="800" fill="#E6EDF3">BD</text>
-    <text x="600" y="128" font-size="15" font-weight="700" letter-spacing="4" fill="#3FB950">DHAKA, BANGLADESH</text>
+    <text x="600" y="128" font-size="15" font-weight="700" letter-spacing="4" fill="#F0883E">DHAKA, BANGLADESH</text>
     <text x="600" y="154" font-size="17" fill="#8B949E">2+ Years of Experience</text>
     <text x="600" y="212" font-size="58" font-weight="800" letter-spacing="1" fill="#F0F6FC">BIJIT DEB</text>
-    <text x="600" y="248" font-size="24" font-weight="600" fill="#3FB950">Full-Stack Developer <tspan fill="#F0883E">|</tspan> Shopify App Developer</text>
+    <text x="600" y="248" font-size="24" font-weight="600" fill="#F0883E">Full-Stack Developer <tspan fill="#3FB950">|</tspan> Shopify App Developer</text>
     <text x="600" y="288" font-size="21" fill="#C9D1D9">Building scalable web applications and eCommerce experiences.</text>
-    <rect x="930" y="270" width="10" height="22" fill="#F0883E">
+    <rect x="930" y="270" width="10" height="22" fill="#3FB950">
       <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
     </rect>
     <rect x="480" y="314" width="240" height="3.5" rx="1.75" fill="url(#accent)"/>
