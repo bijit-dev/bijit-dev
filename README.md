@@ -56,19 +56,23 @@
 
 > ## Frontend
 >
-> <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,reactrouter,vite,threejs&amp;theme=dark" alt="React, Next.js, HTML5, CSS3, Tailwind CSS, React Router, and Vite icons" height="48" />
+> <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwindcss,reactrouter,vite,gsap,threejs&amp;theme=dark" alt="React, Next.js, HTML5, CSS3, Tailwind CSS, React Router, and Vite icons" height="48" />
 >
 > React.js · Next.js · HTML5 · CSS3 · Tailwind CSS · React Router · Vite · GSAP · React Three Fiber
 
 > ## Backend
 >
-> <img src="https://skillicons.dev/icons?i=nodejs,express,graphql&amp;theme=dark" alt="Node.js, Express.js, and GraphQL icons" height="48" />
+> <img src="https://skillicons.dev/icons?i=nodejs,expressjs,nextjs,graphql&amp;theme=dark" alt="Node.js, Express.js, and GraphQL icons" height="48" />
+> <img src="https://img.shields.io/badge/REST_API-161B22?style=for-the-badge&amp;logoColor=3FB950" alt="REST API" />
+> <img src="https://img.shields.io/badge/Zod-161B22?style=for-the-badge&amp;logo=zod&amp;logoColor=3FB950" alt="Zod" />
+> <img src="https://img.shields.io/badge/Auth.js_%2B_RBAC-161B22?style=for-the-badge&amp;logoColor=F0883E" alt="Auth.js and RBAC" />
+> <img src="https://img.shields.io/badge/BullMQ-161B22?style=for-the-badge&amp;logoColor=F0883E" alt="BullMQ" />
 >
 > Node.js · Express.js · Next.js API Routes · REST API · GraphQL · Zod · Auth.js + RBAC · BullMQ
 
 > ## Database
 >
-> <img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma,firebase,redis&amp;theme=dark" alt="PostgreSQL, MongoDB, Prisma, Firebase, and Redis icons" height="48" />
+> <img src="https://skillicons.dev/icons?i=postgresql,mongodb,prisma,firebase,redis&amp;theme=dark" alt="PostgreSQL, MongoDB, Prisma, Firebase, and Redis icons" height="48" />
 >
 > PostgreSQL · MongoDB · Prisma · Firebase · Redis
 
