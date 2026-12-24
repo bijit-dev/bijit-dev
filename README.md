@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=600&amp;size=22&amp;duration=2600&amp;pause=900&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=40&amp;lines=Full-Stack+Developer;Shopify+App+Developer;Building+scalable+web+applications;Building+eCommerce+experiences" alt="Animated typing text: Full-Stack Developer, Shopify App Developer, building scalable web applications and eCommerce experiences" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=600&amp;size=22&amp;duration=2600&amp;pause=900&amp;color=3FB950&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=40&amp;lines=Full-Stack+Developer;Shopify+App+Developer;Building+scalable+web+applications;Building+eCommerce+experiences" alt="Animated typing text: Full-Stack Developer, Shopify App Developer, building scalable web applications and eCommerce experiences" />
 
 </div>
 
@@ -38,15 +38,15 @@
 
 <div align="center">
 
-<img src="https://www.gitskins.com/api/section/stack?username=bijit-dev&amp;theme=github-dark" alt="Bijit Deb language stack" width="100%" />
+<img src="https://www.gitskins.com/api/section/stack?username=bijit-dev&amp;theme=forest" alt="Bijit Deb language stack" width="100%" />
 
-<img src="https://www.gitskins.com/api/section/stats?username=bijit-dev&amp;theme=github-dark" alt="Bijit Deb profile signal: stars, contributions, repositories, and followers" width="100%" />
+<img src="https://www.gitskins.com/api/section/stats?username=bijit-dev&amp;theme=forest" alt="Bijit Deb profile signal: stars, contributions, repositories, and followers" width="100%" />
 
 ### Contribution Activity
 
 <img src="https://ghchart.rshah.org/3fb950/bijit-dev" alt="Bijit Deb contribution activity chart" width="100%" />
 
-<img src="https://streak-stats.demolab.com/?user=bijit-dev&amp;hide_border=true&amp;background=0D1117&amp;ring=3FB950&amp;fire=58A6FF&amp;currStreakNum=E6EDF3&amp;currStreakLabel=58A6FF&amp;sideNums=C9D1D9&amp;sideLabels=8B949E&amp;dates=8B949E&amp;stroke=30363D&amp;border_radius=10" alt="Bijit Deb GitHub contribution streak" height="165" />
+<img src="https://streak-stats.demolab.com/?user=bijit-dev&amp;hide_border=true&amp;background=0D1117&amp;ring=F0883E&amp;fire=F0883E&amp;currStreakNum=E6EDF3&amp;currStreakLabel=3FB950&amp;sideNums=C9D1D9&amp;sideLabels=8B949E&amp;dates=8B949E&amp;stroke=30363D&amp;border_radius=10" alt="Bijit Deb GitHub contribution streak" height="165" />
 
 </div>
 
@@ -79,11 +79,11 @@
 > ## Shopify Development
 >
 > <img src="https://img.shields.io/badge/Shopify-161B22?style=for-the-badge&amp;logo=shopify&amp;logoColor=3FB950" alt="Shopify" />
-> <img src="https://img.shields.io/badge/Liquid-161B22?style=for-the-badge&amp;logoColor=58A6FF" alt="Liquid" />
-> <img src="https://img.shields.io/badge/Admin_API-161B22?style=for-the-badge&amp;logoColor=58A6FF" alt="Shopify Admin API" />
-> <img src="https://img.shields.io/badge/GraphQL_API-161B22?style=for-the-badge&amp;logo=graphql&amp;logoColor=58A6FF" alt="Shopify GraphQL API" />
+> <img src="https://img.shields.io/badge/Liquid-161B22?style=for-the-badge&amp;logoColor=3FB950" alt="Liquid" />
+> <img src="https://img.shields.io/badge/Admin_API-161B22?style=for-the-badge&amp;logoColor=3FB950" alt="Shopify Admin API" />
+> <img src="https://img.shields.io/badge/GraphQL_API-161B22?style=for-the-badge&amp;logo=graphql&amp;logoColor=3FB950" alt="Shopify GraphQL API" />
 > <img src="https://img.shields.io/badge/Polaris-161B22?style=for-the-badge&amp;logoColor=3FB950" alt="Shopify Polaris" />
-> <img src="https://img.shields.io/badge/App_Bridge-161B22?style=for-the-badge&amp;logoColor=58A6FF" alt="Shopify App Bridge" />
+> <img src="https://img.shields.io/badge/App_Bridge-161B22?style=for-the-badge&amp;logoColor=3FB950" alt="Shopify App Bridge" />
 > <img src="https://skillicons.dev/icons?i=remix&amp;theme=dark" alt="Remix icon" height="36" />
 >
 > Shopify · Liquid · Shopify Admin API · Shopify GraphQL API · Polaris · App Bridge · Remix
@@ -110,9 +110,9 @@
 
 <div align="center">
 
-<a href="https://bijitdeb.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&amp;logo=vercel&amp;logoColor=58A6FF" alt="Bijit Deb portfolio" /></a>
+<a href="https://bijitdeb.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&amp;logo=vercel&amp;logoColor=F0883E" alt="Bijit Deb portfolio" /></a>
 <a href="https://www.linkedin.com/in/bijit-deb/"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&amp;logo=linkedin&amp;logoColor=3FB950" alt="Bijit Deb on LinkedIn" /></a>
-<a href="mailto:bijitdeb8@gmail.com"><img src="https://img.shields.io/badge/Gmail-161B22?style=for-the-badge&amp;logo=gmail&amp;logoColor=58A6FF" alt="Email Bijit Deb" /></a>
+<a href="mailto:bijitdeb8@gmail.com"><img src="https://img.shields.io/badge/Gmail-161B22?style=for-the-badge&amp;logo=gmail&amp;logoColor=3FB950" alt="Email Bijit Deb" /></a>
 <a href="https://x.com/bijitdeb01"><img src="https://img.shields.io/badge/X-161B22?style=for-the-badge&amp;logo=x&amp;logoColor=F0F6FC" alt="Bijit Deb on X" /></a>
 <a href="https://github.com/bijit-dev"><img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&amp;logo=github&amp;logoColor=F0F6FC" alt="Bijit Deb on GitHub" /></a>
 
