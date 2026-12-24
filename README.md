@@ -9,7 +9,7 @@
 <a href="mailto:bijitdeb8@gmail.com"><img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&amp;logo=gmail&amp;logoColor=8B5CF6" alt="Email Bijit Deb" /></a>
 <a href="https://x.com/bijitdeb01"><img src="https://img.shields.io/badge/X-161B22?style=for-the-badge&amp;logo=x&amp;logoColor=F0F6FC" alt="Bijit Deb on X" /></a>
 
-**Full-Stack Developer at Softvence IT Ltd (Betopia Group) · Dhaka, Bangladesh · 2+ years of experience**
+**Full-Stack Developer · Shopify App Developer · Dhaka, Bangladesh · 2+ years of experience**
 
 </div>
 
@@ -17,7 +17,7 @@
 
 ## About
 
-I'm a Full-Stack Developer with 2+ years of experience building production web applications and Shopify embedded apps. At **Softvence IT Ltd (Betopia Group)**, I work across the full delivery cycle — merchant-facing dashboards, backend architecture, REST and GraphQL integrations, PostgreSQL database design with Prisma, authentication and authorization, performance optimization, and Docker-based deployment.
+I'm a Full-Stack Developer with 2+ years of experience building production web applications and Shopify embedded apps. In my current role, I work across the full delivery cycle — merchant-facing dashboards, backend architecture, REST and GraphQL integrations, PostgreSQL database design with Prisma, authentication and authorization, performance optimization, and Docker-based deployment.
 
 My focus is practical: clean architecture, reliable APIs, and interfaces that stay fast and maintainable as products grow.
 
@@ -48,7 +48,7 @@ My focus is practical: clean architecture, reliable APIs, and interfaces that st
 
 ## Experience
 
-### Full-Stack Developer — Softvence IT Ltd (Betopia Group)
+### Full-Stack Developer
 
 **February 2026 – Present · Dhaka, Bangladesh**
 
@@ -76,7 +76,7 @@ My focus is practical: clean architecture, reliable APIs, and interfaces that st
     </td>
     <td width="50%" valign="top">
       <h3>ComboKit — Shopify Bundle Builder</h3>
-      <p><sub><strong>Employer Project · Softvence IT Ltd</strong></sub></p>
+      <p><sub><strong>Employer Project</strong></sub></p>
       <p>A Shopify bundle-building app that helps merchants create and manage product bundles from an embedded dashboard.</p>
       <p><sub><strong>Focus:</strong> Merchant dashboard · Product bundles · Shopify integrations</sub></p>
       <p><sub><strong>Stack:</strong> Shopify · Remix · Polaris · App Bridge · GraphQL API</sub></p>
@@ -85,14 +85,14 @@ My focus is practical: clean architecture, reliable APIs, and interfaces that st
   <tr>
     <td width="50%" valign="top">
       <h3>Qorix Review</h3>
-      <p><sub><strong>Employer Project · Softvence IT Ltd</strong></sub></p>
+      <p><sub><strong>Employer Project</strong></sub></p>
       <p>A Shopify app for collecting and presenting product reviews in a merchant-friendly storefront experience.</p>
       <p><sub><strong>Focus:</strong> Review workflows · Merchant settings · Storefront display</sub></p>
       <p><sub><strong>Stack:</strong> Shopify · Remix · Polaris · App Bridge · Admin API</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3>Qorix Currency Converter</h3>
-      <p><sub><strong>Employer Project · Softvence IT Ltd</strong></sub></p>
+      <p><sub><strong>Employer Project</strong></sub></p>
       <p>A Shopify currency conversion app that helps international shoppers view store prices in a familiar currency.</p>
       <p><sub><strong>Focus:</strong> Currency conversion · Merchant configuration · Storefront UX</sub></p>
       <p><sub><strong>Stack:</strong> Shopify · Remix · Polaris · App Bridge · GraphQL API</sub></p>
@@ -101,7 +101,7 @@ My focus is practical: clean architecture, reliable APIs, and interfaces that st
   <tr>
     <td width="50%" valign="top">
       <h3>Qorix Popup &amp; Spin Wheel</h3>
-      <p><sub><strong>Employer Project · Softvence IT Ltd</strong></sub></p>
+      <p><sub><strong>Employer Project</strong></sub></p>
       <p>A Shopify engagement app combining promotional popups with an interactive spin-wheel experience for store visitors.</p>
       <p><sub><strong>Focus:</strong> Promotional popups · Spin wheel · Campaign settings</sub></p>
       <p><sub><strong>Stack:</strong> Shopify · Remix · Polaris · App Bridge · Admin API</sub></p>
