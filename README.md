@@ -28,7 +28,7 @@
 
 <sub>Employer projects are shown at a high level only — no private repositories, internal URLs, or confidential information are linked.</sub>
 
-## 📊 GitHub Stats & Trophies
+## 📊 GitHub Stats
 
 <div align="center">
 
@@ -41,11 +41,9 @@
 
 <br />
 
-<img src="https://github-profile-trophy.vercel.app/?username=bijit-dev&amp;theme=darkhub&amp;no-frame=true&amp;margin-w=8&amp;margin-h=8&amp;column=7" alt="Bijit Deb GitHub trophies" />
 
 <br />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bijit-dev&amp;theme=react-dark&amp;hide_border=true&amp;bg_color=0D1117&amp;area=true&amp;custom_title=Contribution%20Graph" alt="Bijit Deb GitHub contribution activity graph" width="100%" />
 
 </div>
 
