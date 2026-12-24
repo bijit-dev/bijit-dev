@@ -72,6 +72,16 @@
     <text x="66" y="260" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#C9D1D9">Building scalable web applications and eCommerce experiences.</text>
 
     <rect x="66" y="282" width="180" height="3" rx="1.5" fill="url(#accent)"/>
+    <rect x="-260" y="0" width="180" height="320" fill="#58A6FF" opacity="0.07" transform="skewX(-18)">
+      <animate attributeName="x" values="-260;1320" dur="5.5s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="96" cy="90" r="46" fill="none" stroke="#00D9FF" stroke-width="1.6" opacity="0.55">
+      <animate attributeName="r" values="40;52;40" dur="2.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.65;0.12;0.65" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <rect x="612" y="244" width="10" height="20" fill="#00D9FF">
+      <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
     <rect x="0" y="317" width="1200" height="3" fill="url(#accent)"/>
   </g>
   <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="18" fill="none" stroke="#30363D" stroke-width="1.5"/>
