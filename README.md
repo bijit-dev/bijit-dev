@@ -44,7 +44,7 @@
 <br/>
 <img src="https://www.gitskins.com/api/section/stack?username=bijit-dev&amp;theme=satan" alt="Bijit Deb language stack" width="100%" />
 <br/>
-<img src="https://ghchart.rshah.org/3fb950/bijit-dev" alt="Bijit Deb contribution activity chart" width="100%" />
+<img src="https://ghchart.rshah.org/00d9ff/bijit-dev" alt="Bijit Deb contribution activity chart" width="100%" />
 </div>
 
 ## 🛠️ Languages & Tools
