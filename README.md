@@ -1,107 +1,116 @@
-<!-- banner image starts here  -->
-<img src="./images/bijit-deb.png" width="100%">
-<!-- banner image ends here  -->
+# Hey 👋 I'm Bijit Deb
 
-<h1> 👋 Hello, I'm Bijit Deb </h1>
-<h3 align="center">I'm an enthusiastic developer focused on crafting web applications and software, with expertise in Full stack development.</h3>
+<img src="./assets/banner.svg" alt="Bijit Deb — Full-Stack Developer and Shopify App Developer. Building scalable web applications and eCommerce experiences." width="100%" />
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=bijit-dev&label=Profile%20views&color=0e75b6&style=flat" alt="bijitdeb" /> </p>
+## 📌 About Me
 
-<p align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=bijit-dev&theme=juicyfresh" alt="bijitdeb"/></a> </p>
+- 💻 **Full-Stack Developer | Shopify App Developer** with **2+ years** of development experience
+- 🛍️ I build **Shopify embedded applications** with Remix, Polaris, App Bridge, and the Shopify Admin & GraphQL APIs
+- 🚀 I develop production web applications with **React, Next.js, TypeScript, Node.js, and Express**
+- 🗄️ I design databases with **PostgreSQL, MongoDB, Prisma, and Firebase**
+- 🔐 I work on authentication, authorization, REST & GraphQL integrations, and merchant-facing dashboards
+- 🐳 I deploy and maintain applications with **Docker**, Nginx, and Linux
+- 📍 Based in **Dhaka, Bangladesh**
+- 🌐 Portfolio: **[bijitdeb.vercel.app](https://bijitdeb.vercel.app/)**
+- 📫 Reach me at **bijitdeb8@gmail.com**
+- 💼 Open to collaboration, networking, and professional opportunities as a Full-Stack Software Developer
 
-<!-- about-me section starts here  -->
+## 🚀 Featured Projects
 
-### 👨‍🏫 &nbsp; About Me
+| Project | Type | What it is | Stack |
+| --- | --- | --- | --- |
+| **EduCore** — School Management System | Personal | Academic & administrative workflows with a production API, relational database, and caching layer | TypeScript · Node.js · PostgreSQL · Prisma · Redis · Docker |
+| **ComboKit** — Shopify Bundle Builder | Employer | Shopify bundle-building app with an embedded merchant dashboard | Shopify · Remix · Polaris · App Bridge · GraphQL API |
+| **Qorix Review** | Employer | Product review collection and storefront display for Shopify stores | Shopify · Remix · Polaris · App Bridge · Admin API |
+| **Qorix Currency Converter** | Employer | Currency conversion so international shoppers see familiar prices | Shopify · Remix · Polaris · App Bridge · GraphQL API |
+| **Qorix Popup & Spin Wheel** | Employer | Promotional popups with an interactive spin-wheel experience | Shopify · Remix · Polaris · App Bridge · Admin API |
+| **[Personal Portfolio](https://bijitdeb.vercel.app/)** | Personal | My experience, skills, and selected development work | React · Next.js · TypeScript · Tailwind CSS · Vercel |
 
-<p align="justify">
-I am a dedicated Computer Engineering student at Habiganj Polytechnic Institute, Bangladesh.
-</p>
+<sub>Employer projects are shown at a high level only — no private repositories, internal URLs, or confidential information are linked.</sub>
 
-<br/>
+## 📊 GitHub Stats & Trophies
 
+<div align="center">
 
-- 🔭 I’m currently working on [My Portfolio](https://bijitdeb.vercel.app/)
+<img src="https://github-readme-stats.vercel.app/api?username=bijit-dev&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=C9D1D9&amp;icon_color=00D9FF&amp;ring_color=8B5CF6&amp;border_radius=10" alt="Bijit Deb GitHub statistics" height="165" />
+<img src="https://streak-stats.demolab.com/?user=bijit-dev&amp;hide_border=true&amp;background=0D1117&amp;ring=00D9FF&amp;fire=58A6FF&amp;currStreakNum=F0F6FC&amp;currStreakLabel=58A6FF&amp;sideNums=C9D1D9&amp;sideLabels=8B949E&amp;dates=8B949E&amp;stroke=30363D&amp;border_radius=10" alt="Bijit Deb GitHub contribution streak" height="165" />
 
-- 🌱 I’m currently learning **Next.JS**
-
-- 👯 I’m looking to collaborate on [Orebi(eCommerce)](#)
-
-- 👨‍💻 All of my projects are available at [https://bijitdeb.vercel.app/](https://bijitdeb.vercel.app/)
-
-- 📫 How to reach me **bijitdeb8@gmail.com**
-
-- 📄 Know about my experiences [#](#)
-
-
-<!-- about-me section ends here  -->
-
-<!-- Contact me section starts here  -->
-
-<a href="https://www.linkedin.com/in/bijit-deb">
-<img align="left" alt="linkedin" title="linkedin" width="45" hspace="5" src="./images/linkedin.svg" />
-</a>
-<a href="https://twitter.com/bijitdeb01">
-    <img src="https://skillicons.dev/icons?i=twitter" alt="Twitter" width="40" height="40">
-  </a>
-<br />
 <br />
 
-<!-- Contact me section ends here  -->
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bijit-dev&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=C9D1D9&amp;border_radius=10" alt="Bijit Deb most used languages on GitHub" height="165" />
 
+<br />
 
+<img src="https://github-profile-trophy.vercel.app/?username=bijit-dev&amp;theme=darkhub&amp;no-frame=true&amp;margin-w=8&amp;margin-h=8&amp;column=7" alt="Bijit Deb GitHub trophies" />
 
-<h3 align="center">
-  <b>Languages:</b>
-  
-  <p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,c,python" />
-  </a>
-  </p>
+<br />
 
-  <b>Web Dev:</b>
-  
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwindcss,javascript,react" />
-  </a>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=bijit-dev&amp;theme=react-dark&amp;hide_border=true&amp;bg_color=0D1117&amp;area=true&amp;custom_title=Contribution%20Graph" alt="Bijit Deb GitHub contribution activity graph" width="100%" />
 
-  <b>Database:</b>
+</div>
 
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=mysql" />
-  </a>
+## 🛠️ Languages & Tools
 
-  <b>Tools:</b>
+> ## Programming Languages
+>
+> <img src="https://skillicons.dev/icons?i=js,ts&amp;theme=dark" alt="JavaScript and TypeScript icons" height="48" />
+>
+> JavaScript · TypeScript
 
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,figma,vscode" />
-  </a>
-  
+> ## Frontend
+>
+> <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,reactrouter,vite&amp;theme=dark" alt="React, Next.js, HTML5, CSS3, Tailwind CSS, React Router, and Vite icons" height="48" />
+>
+> React.js · Next.js · HTML5 · CSS3 · Tailwind CSS · React Router · Vite
 
+> ## Backend
+>
+> <img src="https://skillicons.dev/icons?i=nodejs,express,graphql&amp;theme=dark" alt="Node.js, Express.js, and GraphQL icons" height="48" />
+>
+> Node.js · Express.js · REST API · GraphQL
 
-  <b>Operating System:</b> 
+> ## Database
+>
+> <img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma,firebase,redis&amp;theme=dark" alt="PostgreSQL, MongoDB, Prisma, Firebase, and Redis icons" height="48" />
+>
+> PostgreSQL · MongoDB · Prisma · Firebase · Redis
 
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=linux,windows" />
-  </a>
-</h3>
+> ## Shopify Development
+>
+> <img src="https://img.shields.io/badge/Shopify-161B22?style=for-the-badge&amp;logo=shopify&amp;logoColor=00D9FF" alt="Shopify" />
+> <img src="https://img.shields.io/badge/Liquid-161B22?style=for-the-badge&amp;logoColor=58A6FF" alt="Liquid" />
+> <img src="https://img.shields.io/badge/Admin_API-161B22?style=for-the-badge&amp;logoColor=58A6FF" alt="Shopify Admin API" />
+> <img src="https://img.shields.io/badge/GraphQL_API-161B22?style=for-the-badge&amp;logo=graphql&amp;logoColor=8B5CF6" alt="Shopify GraphQL API" />
+> <img src="https://img.shields.io/badge/Polaris-161B22?style=for-the-badge&amp;logoColor=00D9FF" alt="Shopify Polaris" />
+> <img src="https://img.shields.io/badge/App_Bridge-161B22?style=for-the-badge&amp;logoColor=58A6FF" alt="Shopify App Bridge" />
+> <img src="https://skillicons.dev/icons?i=remix&amp;theme=dark" alt="Remix icon" height="36" />
+>
+> Shopify · Liquid · Shopify Admin API · Shopify GraphQL API · Polaris · App Bridge · Remix
 
-<h2 align="center"><span style="color:#FF5733;">Connect with Me</span> </h2>
+> ## DevOps & Cloud
+>
+> <img src="https://skillicons.dev/icons?i=docker,nginx,linux,vercel&amp;theme=dark" alt="Docker, Nginx, Linux, and Vercel icons" height="48" />
+>
+> Docker · Nginx · Linux · Vercel
 
-<h3 align="center">
-  <a href="https://github.com/bijit-dev">
-    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="40" height="40">
-  </a> |
-  <a href="https://www.linkedin.com/in/bijit-deb">
-    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="40" height="40">
-  </a> |
-  <a href="https://twitter.com/bijitdeb01">
-    <img src="https://skillicons.dev/icons?i=twitter" alt="Twitter" width="40" height="40">
-  </a>
-</h3>
+> ## Tools
+>
+> <img src="https://skillicons.dev/icons?i=git,github,gitlab,postman,vscode&amp;theme=dark" alt="Git, GitHub, GitLab, Postman, and VS Code icons" height="48" />
+>
+> Git · GitHub · GitLab · Postman · VS Code
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=bijit-dev&show_icons=true&locale=en&layout=compact" alt="bijitdeb" /></p>
+## 🔗 Connect with Me
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=bijit-dev&show_icons=true&locale=en" alt="bijitdeb" /></p>
+<div align="center">
 
-<p href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=bijit-dev&theme=dark&hide_border=true" alt="bijitdeb" /></p>
+<a href="https://bijitdeb.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&amp;logo=vercel&amp;logoColor=58A6FF" alt="Bijit Deb portfolio" /></a>
+<a href="https://www.linkedin.com/in/bijit-deb/"><img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&amp;logo=linkedin&amp;logoColor=00D9FF" alt="Bijit Deb on LinkedIn" /></a>
+<a href="mailto:bijitdeb8@gmail.com"><img src="https://img.shields.io/badge/Gmail-161B22?style=for-the-badge&amp;logo=gmail&amp;logoColor=8B5CF6" alt="Email Bijit Deb" /></a>
+<a href="https://x.com/bijitdeb01"><img src="https://img.shields.io/badge/X-161B22?style=for-the-badge&amp;logo=x&amp;logoColor=F0F6FC" alt="Bijit Deb on X" /></a>
+<a href="https://github.com/bijit-dev"><img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&amp;logo=github&amp;logoColor=F0F6FC" alt="Bijit Deb on GitHub" /></a>
+
+<br /><br />
+
+<img src="./assets/footer.svg" alt="Thanks for visiting — open to collaboration, networking, and professional opportunities." width="100%" />
+
+</div>
