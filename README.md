@@ -42,7 +42,9 @@
 
 <img src="https://www.gitskins.com/api/section/stats?username=bijit-dev&amp;theme=github-dark" alt="Bijit Deb profile signal: stars, contributions, repositories, and followers" width="100%" />
 
-<img src="https://www.gitskins.com/api/section/heatmap?username=bijit-dev&amp;theme=github-dark" alt="Bijit Deb contribution activity" width="100%" />
+### Contribution Activity
+
+<img src="https://ghchart.rshah.org/3fb950/bijit-dev" alt="Bijit Deb contribution activity chart" width="100%" />
 
 <img src="https://streak-stats.demolab.com/?user=bijit-dev&amp;hide_border=true&amp;background=0D1117&amp;ring=3FB950&amp;fire=58A6FF&amp;currStreakNum=E6EDF3&amp;currStreakLabel=58A6FF&amp;sideNums=C9D1D9&amp;sideLabels=8B949E&amp;dates=8B949E&amp;stroke=30363D&amp;border_radius=10" alt="Bijit Deb GitHub contribution streak" height="165" />
 
