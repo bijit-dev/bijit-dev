@@ -180,7 +180,7 @@ Clean architecture, reliable APIs, and interfaces that stay fast as products gro
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=bijit-dev&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=C9D1D9&amp;icon_color=00D9FF&amp;ring_color=8B5CF6&amp;border_radius=10" alt="Bijit Deb GitHub statistics" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=bijit-dev&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=C9D1D9&amp;icon_color=00D9FF&amp;ring_color=8B5CF6&amp;border_radius=10" alt="Bijit Deb GitHub statistics" height="165" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bijit-dev&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=C9D1D9&amp;border_radius=10" alt="Bijit Deb most used languages on GitHub" height="165" />
 
 <br />
