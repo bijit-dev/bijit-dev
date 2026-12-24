@@ -2,6 +2,12 @@
 
 <img src="./assets/banner.svg" alt="Bijit Deb — Full-Stack Developer and Shopify App Developer. Building scalable web applications and eCommerce experiences." width="100%" />
 
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Inter&amp;weight=600&amp;size=22&amp;duration=2600&amp;pause=900&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=40&amp;lines=Full-Stack+Developer;Shopify+App+Developer;Building+scalable+web+applications;Building+eCommerce+experiences" alt="Animated typing text: Full-Stack Developer, Shopify App Developer, building scalable web applications and eCommerce experiences" />
+
+</div>
+
 ## 📌 About Me
 
 - 💻 **Full-Stack Developer | Shopify App Developer** with **2+ years** of development experience
@@ -32,7 +38,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=bijit-dev&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=C9D1D9&amp;icon_color=00D9FF&amp;ring_color=8B5CF6&amp;border_radius=10" alt="Bijit Deb GitHub statistics" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=bijit-dev&amp;show_icons=true&amp;hide_rank=true&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=58A6FF&amp;text_color=C9D1D9&amp;icon_color=00D9FF&amp;ring_color=8B5CF6&amp;border_radius=10" alt="Bijit Deb GitHub statistics" height="165" />
 <img src="https://streak-stats.demolab.com/?user=bijit-dev&amp;hide_border=true&amp;background=0D1117&amp;ring=00D9FF&amp;fire=58A6FF&amp;currStreakNum=F0F6FC&amp;currStreakLabel=58A6FF&amp;sideNums=C9D1D9&amp;sideLabels=8B949E&amp;dates=8B949E&amp;stroke=30363D&amp;border_radius=10" alt="Bijit Deb GitHub contribution streak" height="165" />
 
 <br />
