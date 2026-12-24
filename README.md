@@ -37,17 +37,13 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-
 <img src="https://www.gitskins.com/api/section/stack?username=bijit-dev&amp;theme=forest" alt="Bijit Deb language stack" width="100%" />
-
+<br/>
 <img src="https://www.gitskins.com/api/section/stats?username=bijit-dev&amp;theme=forest" alt="Bijit Deb profile signal: stars, contributions, repositories, and followers" width="100%" />
-
-### Contribution Activity
-
+<br/>
 <img src="https://ghchart.rshah.org/3fb950/bijit-dev" alt="Bijit Deb contribution activity chart" width="100%" />
-
-<img src="https://streak-stats.demolab.com/?user=bijit-dev&amp;hide_border=true&amp;background=0D1117&amp;ring=F0883E&amp;fire=F0883E&amp;currStreakNum=E6EDF3&amp;currStreakLabel=3FB950&amp;sideNums=C9D1D9&amp;sideLabels=8B949E&amp;dates=8B949E&amp;stroke=30363D&amp;border_radius=10" alt="Bijit Deb GitHub contribution streak" height="165" />
-
+<br/>
+<img src="https://streak-stats.demolab.com/?user=bijit-dev&amp;hide_border=true&amp;background=0D1117&amp;ring=F0883E&amp;fire=F0883E&amp;currStreakNum=E6EDF3&amp;currStreakLabel=3FB950&amp;sideNums=C9D1D9&amp;sideLabels=8B949E&amp;dates=8B949E&amp;stroke=30363D&amp;border_radius=10" alt="Bijit Deb GitHub contribution streak" width="72%" />
 </div>
 
 ## 🛠️ Languages & Tools
@@ -101,9 +97,7 @@
 > Git · GitHub · GitLab · Postman · VS Code
 
 <div align="center">
-
 <img src="./assets/workspace.png" alt="Pixel art of a developer workspace at night" width="100%" />
-
 </div>
 
 ## 🔗 Connect with Me
