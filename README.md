@@ -50,21 +50,21 @@
 
 > ## Programming Languages
 >
-> <img src="https://skillicons.dev/icons?i=js,ts&amp;theme=dark" alt="JavaScript and TypeScript icons" height="48" />
+> <img src="https://skillicons.dev/icons?i=js,ts,py,java,cpp&amp;theme=dark" alt="JavaScript, TypeScript, Python, Java, and C++ icons" height="48" />
 >
-> JavaScript · TypeScript
+> JavaScript · TypeScript · Python · Java · C++
 
 > ## Frontend
 >
-> <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,reactrouter,vite&amp;theme=dark" alt="React, Next.js, HTML5, CSS3, Tailwind CSS, React Router, and Vite icons" height="48" />
+> <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,reactrouter,vite,threejs&amp;theme=dark" alt="React, Next.js, HTML5, CSS3, Tailwind CSS, React Router, and Vite icons" height="48" />
 >
-> React.js · Next.js · HTML5 · CSS3 · Tailwind CSS · React Router · Vite
+> React.js · Next.js · HTML5 · CSS3 · Tailwind CSS · React Router · Vite · GSAP · React Three Fiber
 
 > ## Backend
 >
 > <img src="https://skillicons.dev/icons?i=nodejs,express,graphql&amp;theme=dark" alt="Node.js, Express.js, and GraphQL icons" height="48" />
 >
-> Node.js · Express.js · REST API · GraphQL
+> Node.js · Express.js · Next.js API Routes · REST API · GraphQL · Zod · Auth.js + RBAC · BullMQ
 
 > ## Database
 >
@@ -86,9 +86,9 @@
 
 > ## DevOps & Cloud
 >
-> <img src="https://skillicons.dev/icons?i=docker,nginx,linux,vercel&amp;theme=dark" alt="Docker, Nginx, Linux, and Vercel icons" height="48" />
+> <img src="https://skillicons.dev/icons?i=docker,nginx,linux,vercel,cloudflare,grafana,prometheus&amp;theme=dark" alt="Docker, Nginx, Linux, and Vercel icons" height="48" />
 >
-> Docker · Nginx · Linux · Vercel
+> Docker · Nginx · Linux · Vercel · Cloudflare R2 · Hostinger VPS · Grafana · Prometheus
 
 > ## Tools
 >
@@ -96,25 +96,6 @@
 >
 > Git · GitHub · GitLab · Postman · VS Code
 
-
-### Layer & Technology
-
-| Layer | Technology |
-| --- | --- |
-| Frontend | Next.js, TypeScript |
-| UI | Tailwind CSS |
-| Animation | GSAP, React Three Fiber |
-| Backend | Next.js API Routes |
-| Database | PostgreSQL |
-| ORM | Prisma |
-| Validation | Zod |
-| Authentication | Auth.js + RBAC |
-| Caching | Redis |
-| Background Jobs | BullMQ |
-| Storage | Cloudflare R2 |
-| Reverse Proxy | Nginx |
-| Deployment | Docker, Hostinger VPS |
-| Monitoring | Grafana, Prometheus |
 
 <div align="center">
 <img src="./assets/workspace.png" alt="Pixel art of a developer workspace at night" width="100%" />
