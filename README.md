@@ -46,6 +46,20 @@
 <br/>
 <!-- <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=bijit-dev&bg_color=0d1117&color=ffffff&line=3fb950&point=ffffff&area_color=3fb950&area=true&hide_border=true&radius=12&days=30" />
 </div> -->
+## 🟡 Contribution Activity
+
+<div align="center">
+
+<p>Watch my GitHub contributions come to life!</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bijit-dev/bijit-dev/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bijit-dev/bijit-dev/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/bijit-dev/bijit-dev/output/pacman-contribution-graph.svg" width="100%">
+</picture>
+
+</div>
+---
 
 ## 🛠️ Languages & Tools
 
@@ -108,21 +122,6 @@
 <img src="./assets/workspace.svg" alt="Animated developer workspace terminal" width="100%" />
 </div>
 
----
-
-## 🟡 Contribution Activity
-
-<div align="center">
-
-<p>Watch my GitHub contributions come to life!</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bijit-dev/bijit-dev/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bijit-dev/bijit-dev/output/pacman-contribution-graph.svg">
-  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/bijit-dev/bijit-dev/output/pacman-contribution-graph.svg" width="100%">
-</picture>
-
-</div>
 ---
 
 ## 🔗 Connect with Me
